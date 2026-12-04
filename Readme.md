@@ -3,11 +3,12 @@
 <img
   src="https://raw.githubusercontent.com/RealSarveshh/RealSarveshh/refs/heads/main/Assets/video/VID_20261204_150951_418.gif"
   width="100%"
-  style="border-radius: 50px;"
   alt="RealSarveshh Animated Banner"
 />
 
 <br/>
+
+</div>
 
 # 𝗥𝗘𝗔𝗟𝗦𝗔𝗥𝗩𝗘𝗦𝗛 ⚡
 

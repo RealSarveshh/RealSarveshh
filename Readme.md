@@ -18,6 +18,9 @@
 
 </div>
 
+<div 
+  align="center">
+
 [![GitHub](https://img.shields.io/badge/GitHub-RealSarveshh-181717?style=for-the-badge&logo=github)](https://github.com/RealSarveshh)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sarvesh_asatkar_20)
 [![Telegram](https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RealSarveshh)

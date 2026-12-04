@@ -1,7 +1,7 @@
 <div align="center">
 
 <img
-  src="./assets/vid/VID_20261204_150951_418.mp4"
+  src=".Assets/video/VID_20261204_150951_418.gif"
   width="100%"
   style="border-radius: 25px;"
   alt="RealSarveshh Animated Banner"

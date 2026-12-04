@@ -1,18 +1,21 @@
-
 <div align="center">
 
-<!-- LOOPING ANIMATED BANNER -->
-<img src="assets/vid/VID_20261124_230747_945.mp4" width="100%" />
+<img
+  src="./assets/vid/profile-banner.gif"
+  width="100%"
+  style="border-radius: 25px;"
+  alt="RealSarveshh Animated Banner"
+/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=REAL_SARVESHH;VIBE+CODER;HOBBY+DEVELOPER;CODE.+CREATE.+REPEAT." />
+# 𝗥𝗘𝗔𝗟𝗦𝗔𝗥𝗩𝗘𝗦𝗛 ⚡
 
-### 𝗩ɪʙᴇ 𝗖ᴏᴅᴇʀ • 𝗛ᴏʙʙʏ 𝗗ᴇᴠᴇʟᴏᴘᴇʀ ⚡
+### 𝗩ɪʙᴇ 𝗖ᴏᴅᴇʀ • 𝗛ᴏʙʙʏ 𝗗ᴇᴠᴇʟᴏᴘᴇ𝗿
 
 **𝗖ᴏᴅᴇ 𝗪ɪᴛʜ 𝗔ᴛᴛɪᴛᴜᴅᴇ. 𝗕ᴜɪʟᴅ 𝗪ɪᴛʜ 𝗣ᴀssɪᴏɴ.**
 
-<br/>
+</div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-RealSarveshh-181717?style=for-the-badge&logo=github)](https://github.com/RealSarveshh)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sarvesh_asatkar_20)

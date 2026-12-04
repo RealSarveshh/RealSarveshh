@@ -3,8 +3,6 @@
 <img
   src="./assets/vid/VID_20261204_150951_418.mp4"
   width="100%"
-  transform: rotate(-2deg);"
-  border-radius: 25px;"
   style="border-radius: 25px;"
   alt="RealSarveshh Animated Banner"
 />

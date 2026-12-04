@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- LOOPING ANIMATED BANNER -->
-<img src="YOUR_LOO" width="100%" />
+<img src="assets/vid/VID_20261124_230747_945.mp4" width="100%" />
 
 <br/>
 

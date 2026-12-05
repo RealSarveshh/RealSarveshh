@@ -31,7 +31,7 @@
 
 ## 𝗔ʙᴏᴜᴛ 𝗠ᴇ 🥷
 
-```yaml
+```
 Name: Sarveshh
 Username: RealSarveshh
 Role: Hobby Developer

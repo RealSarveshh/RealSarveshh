@@ -1,39 +1,47 @@
-<div align="center"><img src="https://raw.githubusercontent.com/RealSarveshh/RealSarveshh/refs/heads/main/Assets/video/VID_20261204_150951_418.gif" width="100%" alt="RealSarveshh"/><br/>𝗥𝗘𝗔𝗟𝗦𝗔𝗥𝗩𝗘𝗦𝗛
+<div align="center"><img src="https://raw.githubusercontent.com/RealSarveshh/RealSarveshh/refs/heads/main/Assets/video/VID_20261204_150951_418.gif" width="100%" alt="RealSarveshh Banner"/><br/>ʀᴇᴀʟsᴀʀᴠᴇsʜ ⚡
 
-⚡ VIBE CODER • CREATIVE DEVELOPER
+ᴠɪʙᴇ ᴄᴏᴅᴇʀ • ʜᴏʙʙʏ ᴅᴇᴠᴇʟᴏᴘᴇʀ
 
-Turning ideas into code, and imagination into reality.
+ᴄᴏᴅᴇ ᴡɪᴛʜ ᴀᴛᴛɪᴛᴜᴅᴇ. ʙᴜɪʟᴅ ᴡɪᴛʜ ᴘᴀssɪᴏɴ.
 
-<br/><a href="https://github.com/RealSarveshh">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://instagram.com/sarvesh_asatkar_20">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://t.me/RealSarveshh">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white"/>
-</a></div><br/><h2 align="center">ABOUT ME</h2><div align="center">Hey! I'm Sarveshh, a hobby developer who loves experimenting with technology, exploring creative ideas, and building things with code.
+<br/><a href="https://github.com/RealSarveshh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://instagram.com/sarvesh_asatkar_20"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://t.me/RealSarveshh"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 
-I believe in learning by doing, creating something different, and improving with every project.
+</div>---
 
-<br/>Creative Mindset · Independent Thinking · Continuous Learning
+<h2 align="center">ᴀʙᴏᴜᴛ ᴍᴇ 🥷</h2><div align="center">ʜᴇʏ! ɪ'ᴍ sᴀʀᴠᴇsʜʜ, ᴀ ʜᴏʙʙʏ ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴀɴᴅ ᴠɪʙᴇ ᴄᴏᴅᴇʀ.
 
-</div><br/><h2 align="center">TECHNOLOGIES & TOOLS</h2><div align="center"><img src="https://skillicons.dev/icons?i=github,vscode,git,linux&theme=dark" alt="Technologies and Tools"/></div><br/><h2 align="center">GITHUB PERFORMANCE</h2><div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=RealSarveshh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=FFFFFF"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealSarveshh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=FFFFFF"/><br/><br/>
+ɪ ᴇɴᴊᴏʏ ᴇxᴘʟᴏʀɪɴɢ ᴛᴇᴄʜɴᴏʟᴏɢʏ, ᴇxᴘᴇʀɪᴍᴇɴᴛɪɴɢ ᴡɪᴛʜ ɴᴇᴡ ɪᴅᴇᴀs ᴀɴᴅ ᴛᴜʀɴɪɴɢ ᴄʀᴇᴀᴛɪᴠᴇ ᴛʜᴏᴜɢʜᴛs ɪɴᴛᴏ ʀᴇᴀʟɪᴛʏ.
 
-<img width="75%" src="https://streak-stats.demolab.com?user=RealSarveshh&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC"/></div><br/><h2 align="center">LET'S CONNECT</h2><div align="center">Always open to connecting with creative minds and fellow developers.
+ʟᴇᴀʀɴ • ᴄʀᴇᴀᴛᴇ • ᴇxᴘᴇʀɪᴍᴇɴᴛ • ɢʀᴏᴡ
 
-<br/><a href="https://github.com/RealSarveshh">
-<img src="https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="https://instagram.com/sarvesh_asatkar_20">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a><a href="https://t.me/RealSarveshh">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</a></div><br/>---
+<br/>ᴄᴜʀʀᴇɴᴛʟʏ ᴏɴ ᴀ ᴊᴏᴜʀɴᴇʏ ᴛᴏ ʙᴜɪʟᴅ sᴏᴍᴇᴛʜɪɴɢ ᴅɪғғᴇʀᴇɴᴛ. 🚀
 
-<div align="center">MY PHILOSOPHY
+</div>---
 
-"Don't follow the crowd. Create your own identity."
+<h2 align="center">ᴛᴇᴄʜ sᴛᴀᴄᴋ & ᴛᴏᴏʟs 🛠️</h2><div align="center"><img src="https://skillicons.dev/icons?i=github,vscode,git,linux&theme=dark" alt="Tech Stack"/></div>---
 
-<br/>⚡ CODE. CREATE. INNOVATE. ⚡
+<h2 align="center">ɢɪᴛʜᴜʙ sᴛᴀᴛɪsᴛɪᴄs 📊</h2><div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=RealSarveshh&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RealSarveshh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BB86FC"/><br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=RealSarveshh&theme=tokyonight&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC"/></div>---
+
+<h2 align="center">ᴄᴏɴɴᴇᴄᴛ ᴡɪᴛʜ ᴍᴇ 🌐</h2><div align="center">ᴏᴘᴇɴ ᴛᴏ ɴᴇᴡ ɪᴅᴇᴀs, ᴄʀᴇᴀᴛɪᴠᴇ ᴍɪɴᴅs & ᴄᴏᴏʟ ᴄᴏʟʟᴀʙᴏʀᴀᴛɪᴏɴs.
+
+<br/><br/>
+
+<a href="https://github.com/RealSarveshh"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/></a>
+
+<a href="https://instagram.com/sarvesh_asatkar_20"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/></a>
+
+<a href="https://t.me/RealSarveshh"><img src="https://img.shields.io/badge/Telegram-Join-26A5E4?style=for-the-badge&logo=telegram"/></a>
+
+</div>---
+
+<div align="center">ᴍʏ ᴀᴛᴛɪᴛᴜᴅᴇ 😈
+
+"ɴᴏ ᴄᴏᴍᴘᴇᴛɪᴛɪᴏɴ. ᴊᴜsᴛ ᴍʏ ᴏᴡɴ ᴠɪʙᴇ."
+
+<br/>⚡ ᴄᴏᴅᴇ • ᴄʀᴇᴀᴛᴇ • ᴄᴏɴǫᴜᴇʀ ⚡
 
 <br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4B0082,100:0D1117&height=120&section=footer" width="100%" alt="Footer"/></div>
